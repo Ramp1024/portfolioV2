@@ -23,7 +23,9 @@ export default function Sidebar() {
           </a>
         ))}
         <a
-          href="#"
+          href={profile.resumeUrl}
+          target="_blank"
+          rel="noopener noreferrer"
           className="inline-flex items-center gap-2 rounded border border-accent px-3 py-1.5 text-sm lowercase text-accent transition-colors hover:bg-accent hover:text-paper"
         >
           <FileText className="h-4 w-4" />

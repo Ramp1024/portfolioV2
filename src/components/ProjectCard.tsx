@@ -1,25 +1,21 @@
-import { Award as AwardIcon, ChevronDown, Code, ExternalLink } from "lucide-react";
+import { ChevronDown, Code, ExternalLink } from "lucide-react";
 
 export type ProjectCardProps = {
   title: string;
   subtitle?: string;
   description: string;
-  achievements: string[];
   technologies: string[];
   github?: string;
   demo?: string;
-  award?: string;
 };
 
 export default function ProjectCard({
   title,
   subtitle,
   description,
-  achievements,
   technologies,
   github,
   demo,
-  award,
 }: ProjectCardProps) {
   return (
     <details className="group rounded px-4 py-3 transition-colors hover:bg-black/2">
@@ -39,27 +35,6 @@ export default function ProjectCard({
 
       <div className="mt-3 space-y-4 border-t border-black/10 pt-3">
         <p className="text-body text-sm">{description}</p>
-
-        {achievements.length > 0 && (
-          <ul className="space-y-2">
-            {achievements.map((achievement, index) => (
-              <li key={index} className="text-body flex gap-2 text-sm">
-                <span
-                  aria-hidden
-                  className="mt-2 h-1 w-1 shrink-0 rounded-full bg-accent"
-                />
-                <span>{achievement}</span>
-              </li>
-            ))}
-          </ul>
-        )}
-
-        {award && (
-          <p className="text-muted flex items-center gap-2">
-            <AwardIcon className="h-4 w-4 text-zinc-600" />
-            {award}
-          </p>
-        )}
 
         <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 pt-1">
           <ul className="flex flex-wrap gap-2">

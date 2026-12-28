@@ -39,7 +39,6 @@ export default function Experience() {
                   key={`${role.role}-${role.start}`}
                   role={role.role}
                   duration={`${formatDate(role.start)} — ${formatDate(role.end)}`}
-                  highlights={role.highlights}
                 />
               ))}
             </div>

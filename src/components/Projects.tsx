@@ -10,7 +10,7 @@ const featuredProjects = portfolio.projects.filter(
 export default function Projects() {
   return (
     <section id="projects" className="scroll-mt-24">
-      <SectionHeading>What I've Built</SectionHeading>
+      <SectionHeading>What I&apos;ve Built</SectionHeading>
       <div className="-mx-4 space-y-4">
         {featuredProjects.map((project) => (
           <ProjectCard
@@ -18,11 +18,9 @@ export default function Projects() {
             title={project.title}
             subtitle={project.subtitle}
             description={project.description}
-            achievements={project.achievements}
             technologies={project.technologies}
             github={project.github}
             demo={project.demo}
-            award={project.award}
           />
         ))}
       </div>

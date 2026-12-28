@@ -5,6 +5,7 @@ export interface Profile {
   location: string;
   email: string;
   phone?: string;
+  resumeUrl: string;
   summary: string;
 }
 
@@ -19,7 +20,6 @@ export interface Experience {
   location: string;
   start: string;
   end: string; // "Present" for current
-  highlights: string[];
 }
 
 export type ProjectCategory = "AI" | "Infrastructure" | "Web" | "Hackathon";
@@ -31,7 +31,6 @@ export interface Project {
   category: ProjectCategory;
   date: string;
   description: string;
-  achievements: string[];
   technologies: string[];
   github?: string;
   demo?: string;

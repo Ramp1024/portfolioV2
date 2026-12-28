@@ -3,13 +3,14 @@ import type { Portfolio } from "@/types/portfolio";
 export const portfolio: Portfolio = {
   profile: {
     name: "Ramprakash N",
-    title: "Software Developer",
-    tagline: "engineer exploring ai, systems, and interesting problems.",
+    title: "Software Engineer | Full Stack, Platform & Applied AI",
+    tagline: "full stack, platform & applied ai",
     location: "Bengaluru, KA",
     email: "n.ramprakash333@gmail.com",
-    phone: "8667207006",
+    phone: "+91 86672 07006",
+    resumeUrl: "/resume.pdf",
     summary:
-      "Software Engineer with 3+ years of experience architecting enterprise systems, specializing in Contract Lifecycle Management (CLM), workflow automation, microservices, and AI engineering. Led the re-architecture of core CLM workflow capabilities at Conga, enabling migration of 15+ enterprise customers. Member of the CLM AI adoption team, exploring AI-based solutions to simplify complex workflows, reduce development friction, and improve team productivity.",
+      "Engineer who enjoys building reliable systems where AI meets real-world infrastructure — focused on shipping well-crafted, maintainable software.",
   },
 
   socials: [
@@ -28,8 +29,6 @@ export const portfolio: Portfolio = {
       location: "Bengaluru, KA",
       start: "04/2025",
       end: "Present",
-      highlights: [
-      ],
     },
     {
       role: "Associate Software Developer",
@@ -37,7 +36,6 @@ export const portfolio: Portfolio = {
       location: "Bengaluru, KA",
       start: "04/2023",
       end: "03/2025",
-      highlights: [],
     },
     {
       role: "Associate Developer Intern",
@@ -45,12 +43,20 @@ export const portfolio: Portfolio = {
       location: "Bengaluru, KA",
       start: "02/2022",
       end: "07/2022",
-      highlights: [
-      ],
     },
   ],
 
   projects: [
+    {
+      title: "BusinessDost",
+      subtitle: "Voice-first sales assistant · Wispr Flow × Scaler hackathon",
+      featured: true,
+      category: "Hackathon",
+      date: "11/2026",
+      description:
+        "A Hindi/English voice assistant that turns a shop's Excel inventory into searchable products and WhatsApp quotes.",
+      technologies: ["Whisper", "Gemini", "FastAPI", "React"],
+    },
     {
       title: "Vault",
       subtitle: "Local-first Personal RAG Knowledge Platform",
@@ -58,30 +64,19 @@ export const portfolio: Portfolio = {
       category: "AI",
       date: "06/2026",
       description:
-                "Built a privacy-first RAG system over Notion workspaces using local LLMs and hybrid retrieval. Improved retrieval quality from 0.74 → 0.95 Recall@5 through metadata-aware search, BM25, vector retrieval, and reranking.",
-      achievements: [
-      ],
-      technologies: [
-        "FastAPI",
-        "Python",
-        "Qdrant",
-        "Ollama",
-        "React",
-        "TypeScript",
-        "Docker",
-      ],
-      github: "https://github.com/Ramp1024/Vault"
+        "A private way to ask questions of your Notion workspace, combining local LLMs, hybrid search, and cited answers.",
+      technologies: ["Qdrant", "Ollama", "FastAPI", "React"],
+      github: "https://github.com/Ramp1024/Vault",
     },
     {
       title: "Conga Companion AI",
       subtitle: "Conga AI Hackathon",
-      featured: true,
+      featured: false,
       category: "Hackathon",
       date: "06/2026",
       description:
-        "Built an MCP-based AI agent with Harness that automated analytics workflows from dataset creation to dashboard generation through Apache Superset integrations. Part of the only end-to-end cross-product AI solution spanning CPQ, CLM, Approvals, and Reporting.",
-      achievements: [],
-      technologies: ["Python", "MCPs", "Apache Superset", "LLMs"],
+        "An MCP-powered reporting agent that turns requests into Apache Superset charts and dashboards.",
+      technologies: ["Python", "MCP", "Apache Superset"],
       award: "Special recognition from the judging panel — Conga AI Hackathon",
     },
     {
@@ -92,17 +87,7 @@ export const portfolio: Portfolio = {
       date: "03/2021",
       description:
         "A real-time social interaction web application using React, Node.js, and WebSockets, enabling users to connect and communicate instantly.",
-      achievements: [
-        "Secured 2nd Runner-Up position in Elan & Nision Web Development Competition for innovative design and functionality.",
-      ],
-      technologies: [
-        "React",
-        "Node.js",
-        "Express.js",
-        "MongoDB",
-        "CSS",
-        "WebSockets",
-      ],
+      technologies: ["React", "Node.js", "WebSockets"],
       award: "2nd Runner-Up — Elan & Nision Web Development Competition",
     },
     {
@@ -113,10 +98,7 @@ export const portfolio: Portfolio = {
       date: "10/2020",
       description:
         "A civil organization management web platform that facilitated coordination between clients and construction teams.",
-      achievements: [
-        "Awarded 2nd Runner-Up for practical design implementation and usability.",
-      ],
-      technologies: ["HTML", "CSS", "JavaScript", "Bootstrap", "PHP", "MySQL"],
+      technologies: ["JavaScript", "PHP", "MySQL"],
       award: "2nd Runner-Up — SASTRA Utsav Competition",
     },
   ],
@@ -167,34 +149,38 @@ export const portfolio: Portfolio = {
     languages: ["TypeScript", "JavaScript", "Python", "C#", "SQL", "Java"],
     ai: [
       "Retrieval-Augmented Generation (RAG)",
-      "Qdrant",
-      "Semantic Search",
-      "Vector Search",
+      "Embeddings and vector search (Qdrant, Sentence Transformers)",
       "Local LLMs (Ollama)",
-      "Sentence Transformers",
-      "Embedding Models",
+      "MCP",
+      "AI agents",
+      "Tool calling",
       "Retrieval Evaluation (Recall@k, MRR)",
+      "Context Engineering",
+      "Harness Engineering",
     ],
     backend: ["FastAPI", ".NET 8", "PostgreSQL", "REST APIs", "Microservices"],
-    frontend: ["React", "Next.js", "TypeScript", "Redux Toolkit"],
+    frontend: [
+      "React",
+      "Next.js",
+      "Redux Toolkit",
+      "React Context",
+      "Playwright (Java)",
+    ],
     infrastructure: [
       "Docker",
-      "Docker Compose",
-      "Rancher",
       "Kubernetes",
+      "GitHub Actions",
+      "Azure Container Registry",
       "Git",
-      "CI/CD",
     ],
   },
 
   now: {
     building: [
-      "Internal AI agents that streamline engineering workflows through graph-based contextual retrieval, token optimization, and structured tool orchestration.",
+      "An agentic regression-detection system in pilot on the CLM API and test-automation repositories.",
     ],
     learning: [],
     reading: [],
-    exploring: [
-      "AI-based solutions to simplify complex CLM workflows, reduce development friction, and improve team productivity.",
-    ],
+    exploring: ["Diving deeper into AI and the mathematics behind it."],
   },
 };
